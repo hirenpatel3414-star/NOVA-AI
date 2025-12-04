@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova</string>
+
+    <string name="accessibility_description">Nova Automation Service allows the assistant to control other apps on your screen.</string>
+</resources>
